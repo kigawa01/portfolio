@@ -31,12 +31,6 @@ on:
         required: false
         type: string
         default: "."
-    secrets:
-      HARBOR_PASS:
-        required: true
-      GIT_TOKEN:
-        required: true
-
 jobs:
   release:
     runs-on: ubuntu-latest
